@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Hackathon final round with Green AI",
+    "kind": "Hackathon",
+    "description": "A four-person team built the model-routing prototype in about eight hours and reached the final round.",
+    "projectId": "green-ai"
+  },
+  {
+    "title": "Presented FinWise AI at Arthaton 2026",
+    "kind": "Presentation",
+    "description": "Presented the financial decision-intelligence project that later evolved into Kestrel.",
+    "projectId": "finwise-ai"
+  }
+]

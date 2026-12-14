@@ -1,0 +1,27 @@
+{
+  "title": "Google AI Professional Certificate",
+  "shortTitle": "Google AI",
+  "issuer": "Google",
+  "platform": "Coursera",
+  "type": "program",
+  "issueDate": "2026-11-12",
+  "credentialUrl": "https://coursera.org/verify/professional-cert/O8XD5Q6C2JBI",
+  "courses": [
+    "AI Fundamentals",
+    "AI for Brainstorming and Planning",
+    "AI for Research and Insights",
+    "AI for Writing and Communicating",
+    "AI for Content Creation",
+    "AI for Data Analysis",
+    "AI for App Building",
+    "AI for App Deployment"
+  ],
+  "description": "Eight-course professional certificate on applying AI at work, from brainstorming and research to data analysis, app building and deployment, with responsible evaluation of outputs.",
+  "skills": [
+    "Prompting",
+    "Output evaluation",
+    "Responsible AI",
+    "Data analysis",
+    "App building"
+  ]
+}

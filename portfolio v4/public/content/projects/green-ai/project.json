@@ -1,0 +1,43 @@
+{
+  "title": "Green AI",
+  "subtitle": "Complexity-aware model routing",
+  "order": 4,
+  "category": "Sustainable AI",
+  "status": "prototype",
+  "statusLabel": "Hackathon prototype · finalist round",
+  "role": "Team of four",
+  "exhibitStyle": "green-ai",
+  "description": "A prototype that classifies how complex a prompt is and routes it to a smaller or larger model, built by a team of four in about eight hours.",
+  "problem": "Large models are often used by default, even for simple questions that a smaller model could answer.",
+  "features": [
+    "Transparent rule-based classifier that scores prompts as low, medium or high complexity.",
+    "Routes each tier to a smaller or larger Groq-hosted model, with a fallback chain.",
+    "Shows heuristic estimates of energy and CO₂ for each request.",
+    "Playground and sustainability dashboard interface."
+  ],
+  "technologies": [
+    "Python",
+    "FastAPI",
+    "Pydantic",
+    "HTTPX",
+    "Groq API",
+    "React",
+    "Vite",
+    "Tailwind CSS"
+  ],
+  "note": "Team project in a teammate’s repository. In the reviewed version the front end simulates routing; the backend holds the real logic. No savings were measured.",
+  "links": {
+    "github": "https://github.com/Anirudh-J-bit/Reverie"
+  },
+  "featured": true,
+  "captions": {
+    "01-home.webp": "Prototype home page",
+    "02-playground.webp": "Playground (routing and figures in this front end are simulated)"
+  },
+  "diagrams": [
+    {
+      "file": "diagram-green-ai-routing.webp",
+      "caption": "Model-routing workflow"
+    }
+  ]
+}

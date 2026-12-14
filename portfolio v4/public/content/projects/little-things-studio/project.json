@@ -1,0 +1,48 @@
+{
+  "title": "Little Things Studio",
+  "subtitle": "Personalised-gifting storefront demo",
+  "order": 3,
+  "category": "Web & UI",
+  "status": "completed",
+  "statusLabel": "Live front-end demo",
+  "role": "Built the application from a Google Stitch design",
+  "exhibitStyle": "storefront",
+  "description": "A Next.js storefront for personalised gifts with a live customisation preview, a hamper builder, scroll-driven animation and a simulated checkout.",
+  "problem": "Generic store templates feel transactional and lose the warmth that makes a gift personal.",
+  "features": [
+    "Personalisation studio with live preview of initials, typography, finish, glaze and packaging.",
+    "Hamper builder that fills a gift box up to its capacity.",
+    "Catalogue of 30 products with filtering, search, quick view and wishlist.",
+    "Persisted cart and a validated, simulated checkout with coupons and shipping rules.",
+    "Scroll-pinned gift story with reduced-motion and mobile fallbacks."
+  ],
+  "technologies": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS 4",
+    "Zustand",
+    "GSAP",
+    "Motion",
+    "Lenis",
+    "Three.js",
+    "React Hook Form",
+    "Zod"
+  ],
+  "note": "Front end only. No real orders or payments; products and testimonials are fictional.",
+  "links": {
+    "live": "https://littlethings-phi.vercel.app/",
+    "github": "https://github.com/dhruvan77/little-things"
+  },
+  "featured": true,
+  "captions": {
+    "01-home.webp": "Home page",
+    "02-personalisation-studio.webp": "Personalisation studio"
+  },
+  "diagrams": [
+    {
+      "file": "diagram-little-things-architecture.webp",
+      "caption": "Application architecture"
+    }
+  ]
+}

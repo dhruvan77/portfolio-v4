@@ -1,0 +1,49 @@
+{
+  "title": "Room in the Box",
+  "subtitle": "Multi-agent AI discussion platform",
+  "order": 2,
+  "category": "Multi-Agent AI",
+  "status": "completed",
+  "statusLabel": "Live demo",
+  "role": "Developed with AI-assisted coding; integration and deployment",
+  "exhibitStyle": "room-in-the-box",
+  "description": "Put a question to a panel of AI specialists and watch them discuss it live. A Manager AI chooses who speaks next, and a Concluder turns the discussion into a decision.",
+  "problem": "A single chatbot reply is one perspective, delivered with the same confidence whether or not it is right.",
+  "features": [
+    "Seven preset specialist roles plus custom roles; choose two to five per discussion.",
+    "A Manager AI routes each turn over a shared transcript, with retry and fallback so the loop never stalls.",
+    "Messages stream live over Server-Sent Events and can be replayed after reconnecting.",
+    "A Concluder records the decision, trade-offs, dissent and next steps.",
+    "Sessions persist in Supabase with row-level security enabled."
+  ],
+  "technologies": [
+    "Python",
+    "FastAPI",
+    "Groq API",
+    "HTTPX",
+    "Pydantic",
+    "Server-Sent Events",
+    "Supabase",
+    "React",
+    "Vite",
+    "Framer Motion",
+    "Vercel"
+  ],
+  "note": "All agents run on the same underlying model, so their perspectives come from prompting.",
+  "links": {
+    "live": "https://roominthebox.vercel.app/",
+    "github": "https://github.com/dhruvan77/Roominthebox"
+  },
+  "featured": true,
+  "captions": {
+    "01-landing.webp": "Landing page",
+    "02-brief-and-panel.webp": "Writing the brief and choosing specialists",
+    "03-active-room.webp": "Returning to a discussion that is still running"
+  },
+  "diagrams": [
+    {
+      "file": "diagram-room-in-the-box-workflow.webp",
+      "caption": "Multi-agent workflow"
+    }
+  ]
+}

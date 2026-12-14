@@ -1,0 +1,22 @@
+{
+  "title": "Generative AI Strategic Leader Specialization",
+  "shortTitle": "GenAI Leader",
+  "issuer": "Vanderbilt University",
+  "platform": "Coursera",
+  "type": "program",
+  "issueDate": "2026-11-12",
+  "credentialUrl": "https://coursera.org/verify/specialization/BDMDJS91BUSY",
+  "courses": [
+    "Generative AI Deep Research: Strategic AI Edge for Leaders",
+    "Prompt Engineering for ChatGPT",
+    "Generative AI Primer",
+    "Agentic AI and AI Agents: A Primer for Leaders"
+  ],
+  "description": "Four-course specialization on using and leading generative AI, from prompt engineering to agentic AI systems that research and analyse.",
+  "skills": [
+    "Prompt engineering",
+    "Agentic AI",
+    "Deep research",
+    "AI strategy"
+  ]
+}

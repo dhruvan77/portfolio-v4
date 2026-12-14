@@ -1,0 +1,48 @@
+{
+  "title": "FinWise AI",
+  "subtitle": "Financial decision intelligence",
+  "order": 5,
+  "category": "Applied AI",
+  "status": "completed",
+  "statusLabel": "Presented at Arthaton 2026",
+  "role": "Earlier phase of Kestrel",
+  "exhibitStyle": "finwise",
+  "description": "Forecasting, anomaly checks and what-if simulations for personal finance, with an AI coach that explains results calculated by deterministic Python services.",
+  "problem": "Expense trackers explain where money went but rarely help decide what to do next.",
+  "features": [
+    "The model only picks tools and explains results; Python computes every money figure.",
+    "Monthly forecasts and 7, 30 and 90-day balance projections.",
+    "Anomaly checks, purchase and loan simulations, and financial stress tests.",
+    "CSV, Excel and text-based PDF statement import with de-duplication.",
+    "AI coach with 13 server-defined tools, backed by a suite of 88 passing tests."
+  ],
+  "technologies": [
+    "Python",
+    "FastAPI",
+    "SQLAlchemy",
+    "PostgreSQL",
+    "SQLite",
+    "scikit-learn",
+    "Statsmodels",
+    "Pandas",
+    "Groq (GPT-OSS 120B)",
+    "Supabase Auth",
+    "HTML, CSS & JavaScript"
+  ],
+  "note": "Informational analytics project, not financial advice or a regulated product.",
+  "links": {
+    "video": "https://www.youtube.com/watch?v=PCtznztamJI",
+    "github": "https://github.com/dhruvan77/finwise"
+  },
+  "featured": true,
+  "captions": {
+    "01-ai-financial-coach.webp": "AI Financial Coach answering a car-purchase simulation",
+    "02-sign-in.webp": "Sign-in screen"
+  },
+  "diagrams": [
+    {
+      "file": "diagram-finwise-architecture.webp",
+      "caption": "System architecture"
+    }
+  ]
+}

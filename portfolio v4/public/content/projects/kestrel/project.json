@@ -1,0 +1,48 @@
+{
+  "title": "Kestrel",
+  "subtitle": "Proactive conversational AI companion",
+  "order": 1,
+  "category": "Applied AI",
+  "status": "in-progress",
+  "statusLabel": "Working prototype",
+  "role": "Solo project",
+  "exhibitStyle": "kestrel",
+  "description": "A full-stack AI companion that turns everyday chat into individually tracked reminders, then follows up at the right time through live in-app updates and browser push.",
+  "problem": "Reminder apps need forms and manual input, while chat assistants forget a request once the conversation moves on.",
+  "features": [
+    "Creates reminders from plain language and splits multi-item requests into separate tasks.",
+    "Asks a clarifying question when a time is ambiguous instead of guessing.",
+    "Completes, postpones or cancels individual tasks by name.",
+    "Curated long-term memory that can be inspected, edited and deleted.",
+    "Proactive follow-ups over Server-Sent Events and Web Push, with timezone and quiet-hours handling."
+  ],
+  "technologies": [
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "PostgreSQL",
+    "Drizzle ORM",
+    "Firebase Authentication",
+    "Gemini",
+    "Server-Sent Events",
+    "Web Push"
+  ],
+  "note": "Prototype behaviour, not a production service. No public repository or demo yet. Kestrel is the renamed, evolved direction of FinWise AI.",
+  "links": {},
+  "featured": true,
+  "captions": {
+    "01-chat-and-reminders.webp": "Chat with proactive follow-ups and the active reminders panel"
+  },
+  "diagrams": [
+    {
+      "file": "diagram-kestrel-pipeline.webp",
+      "caption": "Processing pipeline"
+    },
+    {
+      "file": "diagram-finwise-to-kestrel.webp",
+      "caption": "How FinWise AI evolved into Kestrel"
+    }
+  ]
+}
