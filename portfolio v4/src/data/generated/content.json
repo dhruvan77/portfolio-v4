@@ -1,0 +1,588 @@
+{
+  "projects": [
+    {
+      "id": "finwise-ai",
+      "title": "FinWise AI",
+      "subtitle": "Financial decision intelligence",
+      "description": "Forecasting, anomaly checks and what-if simulations for personal finance, with an AI coach that explains results calculated by deterministic Python services.",
+      "problem": "Expense trackers explain where money went but rarely help decide what to do next.",
+      "category": "Applied AI",
+      "status": "completed",
+      "statusLabel": "Presented at Arthaton 2026",
+      "role": "Earlier phase of Kestrel",
+      "note": "Informational analytics project, not financial advice or a regulated product.",
+      "features": [
+        "The model only picks tools and explains results; Python computes every money figure.",
+        "Monthly forecasts and 7, 30 and 90-day balance projections.",
+        "Anomaly checks, purchase and loan simulations, and financial stress tests.",
+        "CSV, Excel and text-based PDF statement import with de-duplication.",
+        "AI coach with 13 server-defined tools, backed by a suite of 88 passing tests."
+      ],
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "SQLAlchemy",
+        "PostgreSQL",
+        "SQLite",
+        "scikit-learn",
+        "Statsmodels",
+        "Pandas",
+        "Groq (GPT-OSS 120B)",
+        "Supabase Auth",
+        "HTML, CSS & JavaScript"
+      ],
+      "links": {
+        "video": "https://www.youtube.com/watch?v=PCtznztamJI",
+        "github": "https://github.com/dhruvan77/finwise"
+      },
+      "featured": true,
+      "order": 5,
+      "exhibitStyle": "finwise",
+      "screenshots": [
+        {
+          "src": "content/projects/finwise-ai/01-ai-financial-coach.webp",
+          "caption": "AI Financial Coach answering a car-purchase simulation"
+        },
+        {
+          "src": "content/projects/finwise-ai/02-sign-in.webp",
+          "caption": "Sign-in screen"
+        }
+      ],
+      "diagrams": [
+        {
+          "src": "content/projects/finwise-ai/diagram-finwise-architecture.webp",
+          "caption": "System architecture"
+        }
+      ]
+    },
+    {
+      "id": "green-ai",
+      "title": "Green AI",
+      "subtitle": "Complexity-aware model routing",
+      "description": "A prototype that classifies how complex a prompt is and routes it to a smaller or larger model, built by a team of four in about eight hours.",
+      "problem": "Large models are often used by default, even for simple questions that a smaller model could answer.",
+      "category": "Sustainable AI",
+      "status": "prototype",
+      "statusLabel": "Hackathon prototype · finalist round",
+      "role": "Team of four",
+      "note": "Team project in a teammate’s repository. In the reviewed version the front end simulates routing; the backend holds the real logic. No savings were measured.",
+      "features": [
+        "Transparent rule-based classifier that scores prompts as low, medium or high complexity.",
+        "Routes each tier to a smaller or larger Groq-hosted model, with a fallback chain.",
+        "Shows heuristic estimates of energy and CO₂ for each request.",
+        "Playground and sustainability dashboard interface."
+      ],
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Pydantic",
+        "HTTPX",
+        "Groq API",
+        "React",
+        "Vite",
+        "Tailwind CSS"
+      ],
+      "links": {
+        "github": "https://github.com/Anirudh-J-bit/Reverie"
+      },
+      "featured": true,
+      "order": 4,
+      "exhibitStyle": "green-ai",
+      "screenshots": [
+        {
+          "src": "content/projects/green-ai/01-home.webp",
+          "caption": "Prototype home page"
+        },
+        {
+          "src": "content/projects/green-ai/02-playground.webp",
+          "caption": "Playground (routing and figures in this front end are simulated)"
+        }
+      ],
+      "diagrams": [
+        {
+          "src": "content/projects/green-ai/diagram-green-ai-routing.webp",
+          "caption": "Model-routing workflow"
+        }
+      ]
+    },
+    {
+      "id": "kestrel",
+      "title": "Kestrel",
+      "subtitle": "Proactive conversational AI companion",
+      "description": "A full-stack AI companion that turns everyday chat into individually tracked reminders, then follows up at the right time through live in-app updates and browser push.",
+      "problem": "Reminder apps need forms and manual input, while chat assistants forget a request once the conversation moves on.",
+      "category": "Applied AI",
+      "status": "in-progress",
+      "statusLabel": "Working prototype",
+      "role": "Solo project",
+      "note": "Prototype behaviour, not a production service. No public repository or demo yet. Kestrel is the renamed, evolved direction of FinWise AI.",
+      "features": [
+        "Creates reminders from plain language and splits multi-item requests into separate tasks.",
+        "Asks a clarifying question when a time is ambiguous instead of guessing.",
+        "Completes, postpones or cancels individual tasks by name.",
+        "Curated long-term memory that can be inspected, edited and deleted.",
+        "Proactive follow-ups over Server-Sent Events and Web Push, with timezone and quiet-hours handling."
+      ],
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "Firebase Authentication",
+        "Gemini",
+        "Server-Sent Events",
+        "Web Push"
+      ],
+      "links": {},
+      "featured": true,
+      "order": 1,
+      "exhibitStyle": "kestrel",
+      "screenshots": [
+        {
+          "src": "content/projects/kestrel/01-chat-and-reminders.webp",
+          "caption": "Chat with proactive follow-ups and the active reminders panel"
+        }
+      ],
+      "diagrams": [
+        {
+          "src": "content/projects/kestrel/diagram-finwise-to-kestrel.webp",
+          "caption": "How FinWise AI evolved into Kestrel"
+        },
+        {
+          "src": "content/projects/kestrel/diagram-kestrel-pipeline.webp",
+          "caption": "Processing pipeline"
+        }
+      ]
+    },
+    {
+      "id": "little-things-studio",
+      "title": "Little Things Studio",
+      "subtitle": "Personalised-gifting storefront demo",
+      "description": "A Next.js storefront for personalised gifts with a live customisation preview, a hamper builder, scroll-driven animation and a simulated checkout.",
+      "problem": "Generic store templates feel transactional and lose the warmth that makes a gift personal.",
+      "category": "Web & UI",
+      "status": "completed",
+      "statusLabel": "Live front-end demo",
+      "role": "Built the application from a Google Stitch design",
+      "note": "Front end only. No real orders or payments; products and testimonials are fictional.",
+      "features": [
+        "Personalisation studio with live preview of initials, typography, finish, glaze and packaging.",
+        "Hamper builder that fills a gift box up to its capacity.",
+        "Catalogue of 30 products with filtering, search, quick view and wishlist.",
+        "Persisted cart and a validated, simulated checkout with coupons and shipping rules.",
+        "Scroll-pinned gift story with reduced-motion and mobile fallbacks."
+      ],
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS 4",
+        "Zustand",
+        "GSAP",
+        "Motion",
+        "Lenis",
+        "Three.js",
+        "React Hook Form",
+        "Zod"
+      ],
+      "links": {
+        "live": "https://littlethings-phi.vercel.app/",
+        "github": "https://github.com/dhruvan77/little-things"
+      },
+      "featured": true,
+      "order": 3,
+      "exhibitStyle": "storefront",
+      "screenshots": [
+        {
+          "src": "content/projects/little-things-studio/01-home.webp",
+          "caption": "Home page"
+        },
+        {
+          "src": "content/projects/little-things-studio/02-personalisation-studio.webp",
+          "caption": "Personalisation studio"
+        }
+      ],
+      "diagrams": [
+        {
+          "src": "content/projects/little-things-studio/diagram-little-things-architecture.webp",
+          "caption": "Application architecture"
+        }
+      ]
+    },
+    {
+      "id": "room-in-the-box",
+      "title": "Room in the Box",
+      "subtitle": "Multi-agent AI discussion platform",
+      "description": "Put a question to a panel of AI specialists and watch them discuss it live. A Manager AI chooses who speaks next, and a Concluder turns the discussion into a decision.",
+      "problem": "A single chatbot reply is one perspective, delivered with the same confidence whether or not it is right.",
+      "category": "Multi-Agent AI",
+      "status": "completed",
+      "statusLabel": "Live demo",
+      "role": "Developed with AI-assisted coding; integration and deployment",
+      "note": "All agents run on the same underlying model, so their perspectives come from prompting.",
+      "features": [
+        "Seven preset specialist roles plus custom roles; choose two to five per discussion.",
+        "A Manager AI routes each turn over a shared transcript, with retry and fallback so the loop never stalls.",
+        "Messages stream live over Server-Sent Events and can be replayed after reconnecting.",
+        "A Concluder records the decision, trade-offs, dissent and next steps.",
+        "Sessions persist in Supabase with row-level security enabled."
+      ],
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Groq API",
+        "HTTPX",
+        "Pydantic",
+        "Server-Sent Events",
+        "Supabase",
+        "React",
+        "Vite",
+        "Framer Motion",
+        "Vercel"
+      ],
+      "links": {
+        "live": "https://roominthebox.vercel.app/",
+        "github": "https://github.com/dhruvan77/Roominthebox"
+      },
+      "featured": true,
+      "order": 2,
+      "exhibitStyle": "room-in-the-box",
+      "screenshots": [
+        {
+          "src": "content/projects/room-in-the-box/01-landing.webp",
+          "caption": "Landing page"
+        },
+        {
+          "src": "content/projects/room-in-the-box/02-brief-and-panel.webp",
+          "caption": "Writing the brief and choosing specialists"
+        },
+        {
+          "src": "content/projects/room-in-the-box/03-active-room.webp",
+          "caption": "Returning to a discussion that is still running"
+        }
+      ],
+      "diagrams": [
+        {
+          "src": "content/projects/room-in-the-box/diagram-room-in-the-box-workflow.webp",
+          "caption": "Multi-agent workflow"
+        }
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "id": "google-ai-for-app-building",
+      "title": "AI for App Building",
+      "shortTitle": "AI for App Building",
+      "issuer": "Google",
+      "platform": "Coursera",
+      "type": "course",
+      "status": "completed",
+      "issueDate": "2026-11-10",
+      "credentialUrl": "https://coursera.org/verify/QLW6C7F2ING3",
+      "partOf": "google-ai-professional",
+      "courses": [],
+      "skills": [],
+      "description": "",
+      "file": "content/certificates/google-ai-for-app-building/certificate.pdf",
+      "preview": "content/certificates/google-ai-for-app-building/preview.webp",
+      "thumbnail": "content/certificates/google-ai-for-app-building/thumb.webp"
+    },
+    {
+      "id": "google-ai-for-app-deployment",
+      "title": "AI for App Deployment",
+      "shortTitle": "AI for App Deployment",
+      "issuer": "Google",
+      "platform": "Coursera",
+      "type": "course",
+      "status": "completed",
+      "issueDate": "2026-11-12",
+      "credentialUrl": "https://coursera.org/verify/A0FFECW6OZ9R",
+      "partOf": "google-ai-professional",
+      "courses": [],
+      "skills": [],
+      "description": "",
+      "file": "content/certificates/google-ai-for-app-deployment/certificate.pdf",
+      "preview": "content/certificates/google-ai-for-app-deployment/preview.webp",
+      "thumbnail": "content/certificates/google-ai-for-app-deployment/thumb.webp"
+    },
+    {
+      "id": "google-ai-for-brainstorming-and-planning",
+      "title": "AI for Brainstorming and Planning",
+      "shortTitle": "AI for Brainstorming and Planning",
+      "issuer": "Google",
+      "platform": "Coursera",
+      "type": "course",
+      "status": "completed",
+      "issueDate": "2026-11-06",
+      "credentialUrl": "https://coursera.org/verify/O67PENO3NB6L",
+      "partOf": "google-ai-professional",
+      "courses": [],
+      "skills": [],
+      "description": "",
+      "file": "content/certificates/google-ai-for-brainstorming-and-planning/certificate.pdf",
+      "preview": "content/certificates/google-ai-for-brainstorming-and-planning/preview.webp",
+      "thumbnail": "content/certificates/google-ai-for-brainstorming-and-planning/thumb.webp"
+    },
+    {
+      "id": "google-ai-for-content-creation",
+      "title": "AI for Content Creation",
+      "shortTitle": "AI for Content Creation",
+      "issuer": "Google",
+      "platform": "Coursera",
+      "type": "course",
+      "status": "completed",
+      "issueDate": "2026-11-09",
+      "credentialUrl": "https://coursera.org/verify/LJ3GGAL1L8DM",
+      "partOf": "google-ai-professional",
+      "courses": [],
+      "skills": [],
+      "description": "",
+      "file": "content/certificates/google-ai-for-content-creation/certificate.pdf",
+      "preview": "content/certificates/google-ai-for-content-creation/preview.webp",
+      "thumbnail": "content/certificates/google-ai-for-content-creation/thumb.webp"
+    },
+    {
+      "id": "google-ai-for-data-analysis",
+      "title": "AI for Data Analysis",
+      "shortTitle": "AI for Data Analysis",
+      "issuer": "Google",
+      "platform": "Coursera",
+      "type": "course",
+      "status": "completed",
+      "issueDate": "2026-11-11",
+      "credentialUrl": "https://coursera.org/verify/SVWMS9YEKP14",
+      "partOf": "google-ai-professional",
+      "courses": [],
+      "skills": [],
+      "description": "",
+      "file": "content/certificates/google-ai-for-data-analysis/certificate.pdf",
+      "preview": "content/certificates/google-ai-for-data-analysis/preview.webp",
+      "thumbnail": "content/certificates/google-ai-for-data-analysis/thumb.webp"
+    },
+    {
+      "id": "google-ai-for-research-and-insights",
+      "title": "AI for Research and Insights",
+      "shortTitle": "AI for Research and Insights",
+      "issuer": "Google",
+      "platform": "Coursera",
+      "type": "course",
+      "status": "completed",
+      "issueDate": "2026-11-07",
+      "credentialUrl": "https://coursera.org/verify/9VSO0CKFL0HR",
+      "partOf": "google-ai-professional",
+      "courses": [],
+      "skills": [],
+      "description": "",
+      "file": "content/certificates/google-ai-for-research-and-insights/certificate.pdf",
+      "preview": "content/certificates/google-ai-for-research-and-insights/preview.webp",
+      "thumbnail": "content/certificates/google-ai-for-research-and-insights/thumb.webp"
+    },
+    {
+      "id": "google-ai-for-writing-and-communicating",
+      "title": "AI for Writing and Communicating",
+      "shortTitle": "AI for Writing and Communicating",
+      "issuer": "Google",
+      "platform": "Coursera",
+      "type": "course",
+      "status": "completed",
+      "issueDate": "2026-11-09",
+      "credentialUrl": "https://coursera.org/verify/US8ZBGL0LB6Q",
+      "partOf": "google-ai-professional",
+      "courses": [],
+      "skills": [],
+      "description": "",
+      "file": "content/certificates/google-ai-for-writing-and-communicating/certificate.pdf",
+      "preview": "content/certificates/google-ai-for-writing-and-communicating/preview.webp",
+      "thumbnail": "content/certificates/google-ai-for-writing-and-communicating/thumb.webp"
+    },
+    {
+      "id": "google-ai-fundamentals",
+      "title": "AI Fundamentals",
+      "shortTitle": "AI Fundamentals",
+      "issuer": "Google",
+      "platform": "Coursera",
+      "type": "course",
+      "status": "completed",
+      "issueDate": "2026-11-06",
+      "credentialUrl": "https://coursera.org/verify/3S1H3YWEQNPX",
+      "partOf": "google-ai-professional",
+      "courses": [],
+      "skills": [],
+      "description": "",
+      "file": "content/certificates/google-ai-fundamentals/certificate.pdf",
+      "preview": "content/certificates/google-ai-fundamentals/preview.webp",
+      "thumbnail": "content/certificates/google-ai-fundamentals/thumb.webp"
+    },
+    {
+      "id": "google-ai-professional",
+      "title": "Google AI Professional Certificate",
+      "shortTitle": "Google AI",
+      "issuer": "Google",
+      "platform": "Coursera",
+      "type": "program",
+      "status": "completed",
+      "issueDate": "2026-11-12",
+      "credentialUrl": "https://coursera.org/verify/professional-cert/O8XD5Q6C2JBI",
+      "partOf": "",
+      "courses": [
+        "AI Fundamentals",
+        "AI for Brainstorming and Planning",
+        "AI for Research and Insights",
+        "AI for Writing and Communicating",
+        "AI for Content Creation",
+        "AI for Data Analysis",
+        "AI for App Building",
+        "AI for App Deployment"
+      ],
+      "skills": [
+        "Prompting",
+        "Output evaluation",
+        "Responsible AI",
+        "Data analysis",
+        "App building"
+      ],
+      "description": "Eight-course professional certificate on applying AI at work, from brainstorming and research to data analysis, app building and deployment, with responsible evaluation of outputs.",
+      "file": "content/certificates/google-ai-professional/certificate.pdf",
+      "preview": "content/certificates/google-ai-professional/preview.webp",
+      "thumbnail": "content/certificates/google-ai-professional/thumb.webp"
+    },
+    {
+      "id": "google-cybersecurity",
+      "title": "Google Cybersecurity Professional Certificate",
+      "shortTitle": "Cybersecurity",
+      "issuer": "Google",
+      "platform": "Coursera",
+      "type": "program",
+      "status": "in-progress",
+      "issueDate": "",
+      "credentialUrl": "",
+      "partOf": "",
+      "courses": [],
+      "skills": [],
+      "description": "Currently working through this programme. No certificate has been issued yet.",
+      "file": "",
+      "preview": "",
+      "thumbnail": ""
+    },
+    {
+      "id": "umich-programming-for-everybody",
+      "title": "Programming for Everybody (Getting Started with Python)",
+      "shortTitle": "Python",
+      "issuer": "University of Michigan",
+      "platform": "Coursera",
+      "type": "course",
+      "status": "completed",
+      "issueDate": "2026-11-09",
+      "credentialUrl": "https://coursera.org/verify/F45ZWXAGMKZV",
+      "partOf": "",
+      "courses": [],
+      "skills": [
+        "Python"
+      ],
+      "description": "",
+      "file": "content/certificates/umich-programming-for-everybody/certificate.pdf",
+      "preview": "content/certificates/umich-programming-for-everybody/preview.webp",
+      "thumbnail": "content/certificates/umich-programming-for-everybody/thumb.webp"
+    },
+    {
+      "id": "vanderbilt-genai-deep-research",
+      "title": "Generative AI Deep Research: Strategic AI Edge for Leaders",
+      "shortTitle": "Generative AI Deep Research: Strategic AI Edge for Leaders",
+      "issuer": "Vanderbilt University",
+      "platform": "Coursera",
+      "type": "course",
+      "status": "completed",
+      "issueDate": "2026-11-10",
+      "credentialUrl": "https://coursera.org/verify/5TFS26YWYCWT",
+      "partOf": "vanderbilt-genai-strategic-leader",
+      "courses": [],
+      "skills": [],
+      "description": "",
+      "file": "content/certificates/vanderbilt-genai-deep-research/certificate.pdf",
+      "preview": "content/certificates/vanderbilt-genai-deep-research/preview.webp",
+      "thumbnail": "content/certificates/vanderbilt-genai-deep-research/thumb.webp"
+    },
+    {
+      "id": "vanderbilt-genai-primer",
+      "title": "Generative AI Primer",
+      "shortTitle": "Generative AI Primer",
+      "issuer": "Vanderbilt University",
+      "platform": "Coursera",
+      "type": "course",
+      "status": "completed",
+      "issueDate": "2026-11-10",
+      "credentialUrl": "https://coursera.org/verify/CIG5B9FZPONM",
+      "partOf": "vanderbilt-genai-strategic-leader",
+      "courses": [],
+      "skills": [],
+      "description": "",
+      "file": "content/certificates/vanderbilt-genai-primer/certificate.pdf",
+      "preview": "content/certificates/vanderbilt-genai-primer/preview.webp",
+      "thumbnail": "content/certificates/vanderbilt-genai-primer/thumb.webp"
+    },
+    {
+      "id": "vanderbilt-genai-strategic-leader",
+      "title": "Generative AI Strategic Leader Specialization",
+      "shortTitle": "GenAI Leader",
+      "issuer": "Vanderbilt University",
+      "platform": "Coursera",
+      "type": "program",
+      "status": "completed",
+      "issueDate": "2026-11-12",
+      "credentialUrl": "https://coursera.org/verify/specialization/BDMDJS91BUSY",
+      "partOf": "",
+      "courses": [
+        "Generative AI Deep Research: Strategic AI Edge for Leaders",
+        "Prompt Engineering for ChatGPT",
+        "Generative AI Primer",
+        "Agentic AI and AI Agents: A Primer for Leaders"
+      ],
+      "skills": [
+        "Prompt engineering",
+        "Agentic AI",
+        "Deep research",
+        "AI strategy"
+      ],
+      "description": "Four-course specialization on using and leading generative AI, from prompt engineering to agentic AI systems that research and analyse.",
+      "file": "content/certificates/vanderbilt-genai-strategic-leader/certificate.pdf",
+      "preview": "content/certificates/vanderbilt-genai-strategic-leader/preview.webp",
+      "thumbnail": "content/certificates/vanderbilt-genai-strategic-leader/thumb.webp"
+    },
+    {
+      "id": "vanderbilt-prompt-engineering-chatgpt",
+      "title": "Prompt Engineering for ChatGPT",
+      "shortTitle": "Prompt Engineering for ChatGPT",
+      "issuer": "Vanderbilt University",
+      "platform": "Coursera",
+      "type": "course",
+      "status": "completed",
+      "issueDate": "2026-11-10",
+      "credentialUrl": "https://coursera.org/verify/VF2YHE6TSDKW",
+      "partOf": "vanderbilt-genai-strategic-leader",
+      "courses": [],
+      "skills": [],
+      "description": "",
+      "file": "content/certificates/vanderbilt-prompt-engineering-chatgpt/certificate.pdf",
+      "preview": "content/certificates/vanderbilt-prompt-engineering-chatgpt/preview.webp",
+      "thumbnail": "content/certificates/vanderbilt-prompt-engineering-chatgpt/thumb.webp"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Hackathon final round with Green AI",
+      "kind": "Hackathon",
+      "description": "A four-person team built the model-routing prototype in about eight hours and reached the final round.",
+      "projectId": "green-ai"
+    },
+    {
+      "title": "Presented FinWise AI at Arthaton 2026",
+      "kind": "Presentation",
+      "description": "Presented the financial decision-intelligence project that later evolved into Kestrel.",
+      "projectId": "finwise-ai"
+    }
+  ]
+}
